@@ -1,0 +1,4 @@
+[application]
+
+config/name="Nothing demo"
+config/features=PackedStringArray("4.7")
