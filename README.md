@@ -1,5 +1,8 @@
 # Nothing
 
+<img width="720" height="720" alt="nothing" src="https://github.com/user-attachments/assets/ae50cde7-2ea9-40c5-b67b-c573515004b8" />
+
+
 A node for Godot 4.7 that does nothing.
 
 It does not take scripts, children, names, groups, signals or a new type.
